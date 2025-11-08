@@ -1,0 +1,15 @@
+# depslib dependency file v1.0
+1719198444 source:c:\couckey\xmum\degree\year 2\sem 3\algorithm\assignment\project\car\main.cpp
+	<iostream>
+	<string>
+	<sstream>
+	<cctype>
+	<algorithm>
+	<vector>
+	<fstream>
+	<map>
+	<random>
+	<cstdio>
+	<ctime>
+	<iomanip>
+
